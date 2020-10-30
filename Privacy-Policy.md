@@ -11,11 +11,11 @@ Information Collection and Use
 For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
 
 The app does use third party services that may collect information used to identify you.
-[Steam](https://store.steampowered.com/privacy_agreement/)
+
 Link to privacy policy of third party service providers used by the app
 
-    [Steam](https://store.steampowered.com/privacy_agreement/)
-    [Oculus](https://www.oculus.com/legal/privacy-policy/)
+[Steam](https://store.steampowered.com/privacy_agreement/)
+[Oculus](https://www.oculus.com/legal/privacy-policy/)
 
 Log Data
 
