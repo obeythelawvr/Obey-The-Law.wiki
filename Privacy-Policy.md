@@ -15,6 +15,7 @@ The app does use third party services that may collect information used to ident
 Link to privacy policy of third party service providers used by the app
 
 [Steam](https://store.steampowered.com/privacy_agreement/)
+
 [Oculus](https://www.oculus.com/legal/privacy-policy/)
 
 Log Data
